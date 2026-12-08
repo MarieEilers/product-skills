@@ -36,7 +36,7 @@ No Jira stories. No stakeholder emails. No slides. No pats on the back.
 | `SKILL.md` | Attitude, four modes, anti-patterns, how a session runs |
 | `templates/01-strategic-context.md` | Template: your role, products, stakeholders, constraints |
 | `templates/02-current-themes.md` | Template: your current topics |
-| `templates/03-reference-frameworks.md` | Shared vocabulary: Cagan, Follett, Patton, Torres, Team Topologies |
+| `templates/03-reference-frameworks.md` | Shared vocabulary: Cagan, Follett, Patton, Torres, Wille, Team Topologies |
 | `templates/04-coaching-log.md` | Template: what you take away from sessions, in your own words |
 | `templates/05-privat-notizen.md` | Just for you, stays out of the conversation |
 
@@ -44,6 +44,6 @@ The skill and its templates are written in German; the coach translates the temp
 
 ## Sources
 
-Marty Cagan: *Inspired*, *Empowered* (with Chris Jones), *Transformed* · Jeff Patton: *User Story Mapping* · Mary Parker Follett: *Dynamic Administration* · Teresa Torres: *Continuous Discovery Habits* · Matthew Skelton, Manuel Pais: *Team Topologies*
+Marty Cagan: *Inspired*, *Empowered* (with Chris Jones), *Transformed* · Jeff Patton: *User Story Mapping* · Mary Parker Follett: *Dynamic Administration* · Teresa Torres: *Continuous Discovery Habits* · Teresa Torres, Petra Wille: *All Things Product* podcast, episode "Solution-First Discovery" · Matthew Skelton, Manuel Pais: *Team Topologies*
 
 Background (German): [Product Engineering Coach: ein Claude-Skill, der widerspricht statt abzunicken](https://marieeilers.github.io/bluu/beitraege/product-coach/)

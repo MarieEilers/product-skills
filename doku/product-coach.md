@@ -36,7 +36,7 @@ Keine Jira-Stories. Keine Stakeholder-Mails. Keine Folien. Kein Schulterklopfen.
 | `SKILL.md` | Haltung, vier Modi, Anti-Muster, Ablauf einer Sitzung |
 | `templates/01-strategic-context.md` | Vorlage: deine Rolle, Produkte, Stakeholder, Zwänge |
 | `templates/02-current-themes.md` | Vorlage: deine aktuellen Themen |
-| `templates/03-reference-frameworks.md` | gemeinsames Vokabular: Cagan, Follett, Patton, Torres, Team Topologies |
+| `templates/03-reference-frameworks.md` | gemeinsames Vokabular: Cagan, Follett, Patton, Torres, Wille, Team Topologies |
 | `templates/04-coaching-log.md` | Vorlage: was du aus Sitzungen mitnimmst, in deinen Worten |
 | `templates/05-privat-notizen.md` | nur für dich, gehört nicht ins Gespräch |
 
@@ -44,4 +44,4 @@ Du musst vorab nichts ausfüllen. Die Beispiele in den Vorlagen sind erfunden.
 
 ## Quellen
 
-Marty Cagan: *Inspired*, *Empowered* (mit Chris Jones), *Transformed* · Jeff Patton: *User Story Mapping* · Mary Parker Follett: *Dynamic Administration* · Teresa Torres: *Continuous Discovery Habits* · Matthew Skelton, Manuel Pais: *Team Topologies*
+Marty Cagan: *Inspired*, *Empowered* (mit Chris Jones), *Transformed* · Jeff Patton: *User Story Mapping* · Mary Parker Follett: *Dynamic Administration* · Teresa Torres: *Continuous Discovery Habits* · Teresa Torres, Petra Wille: Podcast *All Things Product*, Folge „Solution-First Discovery“ · Matthew Skelton, Manuel Pais: *Team Topologies*

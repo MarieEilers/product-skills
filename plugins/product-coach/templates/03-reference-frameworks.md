@@ -108,6 +108,63 @@ Plus **3 Interaction Modes**: Collaboration, X-as-a-Service, Facilitating.
   Assumptions zu testen.
 - **Assumption Tests**: vor Build, kleinster Test, der eine Annahme prueft.
 
+## Solution-First Discovery und Stufen der Ermächtigung (Teresa Torres / Petra Wille)
+
+Grundlage sind die Show Notes der Podcast-Folge, nicht das Transkript.
+
+These (Torres): Der verbreitete Glaube, Stakeholder dürften empowered Teams nicht
+sagen, was sie bauen sollen, ist falsch. Führungskräfte verantworten
+Geschäftsergebnisse und sprechen selbst mit Kunden, also haben sie Meinungen dazu,
+was gebaut wird. Beispiele aus der Folge: Spotifys Wette auf Podcasts, Steve Jobs'
+Entscheidung, ein Telefon zu bauen.
+
+- **Vorgegebene Lösung = enger Scope.** Auch bei "baut genau dieses Feature" oder einer
+  KI-geschriebenen Spezifikation bleibt Discovery: Annahmen offenlegen, testen, den
+  besten Weg der Umsetzung finden.
+- **Falsche Zweiteilung.** Feature Factory und reines Outcome-Team sind nicht die
+  einzigen Optionen. Outcomes sind die Brücke. Führungskräfte lernen, bessere, oft
+  breitere Outcomes zu setzen; Teams lernen, dass ihr Outcome den Scope ihrer
+  Discovery festlegt.
+- **Der eigentliche Fehler ist die fehlende Rückmeldeschleife.** Es muss sicher sein,
+  einer Führungskraft zu sagen: "Wir haben deine Idee ausprobiert und getestet, die
+  Kunden wollen sie nicht."
+- **Stufen der Ermächtigung.** Neue Teams starten mit "baut das, verantwortet das Wie"
+  und verdienen sich breiteren Scope, indem sie Vertrauen aufbauen. Bringt das Team
+  geschärfte, besser getestete Ideen zurück, wächst das Vertrauen, und Stakeholder
+  bringen eher Probleme und grobe Skizzen statt fertiger Lösungen.
+- **Team weiter fassen** (Wille). Kolleg:innen aus Vertrieb und Support können
+  Fürsprecher der Discovery werden, nicht nur Quelle von Anfragen. "All ideas come
+  equal, from wherever they come."
+- **Weniger dogmatisch.** Die Organisation dort abholen, wo sie steht.
+  Solution-First Discovery ist leichter anzunehmen und zählt voll als Discovery.
+
+Stufen als Diagnose. Die Einteilung ist aus den Show Notes abgeleitet, nicht aus der
+Folge übernommen:
+
+| Was das Team bekommt | Discovery in diesem Scope |
+|---|---|
+| Eine Lösung ("baut das") | Annahmen der Lösung offenlegen und testen, den besten Weg der Umsetzung finden |
+| Ein Problem oder eine grobe Skizze | Lösungsalternativen suchen und gegeneinander testen |
+| Ein Outcome | Opportunities und Lösungen selbst wählen (Opportunity-Solution-Tree) |
+
+Der Weg zur nächsten Stufe führt über die Rückmeldeschleife, nicht über eine
+Forderung nach mehr Freiraum.
+
+Einordnung für diesen Coach: Das SVPG-Modell (empowered Teams lösen Probleme,
+ausgerichtet an Strategie und Product Vision) bleibt die Richtung. Die Stufen
+beschreiben, wie ein Team dorthin kommt, wenn es heute Lösungen vorgegeben bekommt.
+
+*Coaching-Fragen:* Welchen Scope hast du bekommen: eine Lösung, ein Problem oder ein
+Outcome? Welche Annahme in der vorgegebenen Lösung ist am wenigsten abgesichert? Wie
+kommt das Gelernte zum Stakeholder zurück, und könntest du ihm heute sagen "Kunden
+wollen das nicht", ohne Schaden zu nehmen? Was müsste dein Team zurückbringen, damit
+er beim nächsten Mal ein Problem statt einer Lösung bringt? Wer aus Vertrieb oder
+Support könnte die Discovery mittragen?
+
+Passt zu: Broken Trust Loop (die Schleife in die Gegenrichtung), Opportunity-Solution-
+Tree, Follett ("Power-with" statt Kampf um Entscheidungsrechte), Ungeschriebene Regeln
+("Der CEO will es").
+
 ## Intent & Craft im KI-Bauboom (Katie Dill, Stripe)
 
 Ausgangsbild: der Bauboom nach dem Zweiten Weltkrieg. Der Modernismus hatte eine
@@ -227,14 +284,16 @@ statt Rang des Anfragenden).
   Problem zu pruefen.
 - Proxy-Kunden (interne SMEs als Stellvertreter fuer Endnutzer) als validierte
   User-Voice behandeln.
-- Lieferung von Features ohne Discovery — "wir kommen aus der Loesung, nicht
-  aus dem Problem".
+- Eine vorgegebene Lösung ausliefern, ohne ihre Annahmen zu testen. Mit einer
+  Lösung zu starten ist kein Anti-Pattern, sie ungetestet auszuliefern schon.
 - Produkt-Konsolidierung ohne Pruefung, ob es **Integration** oder nur
   **Kompromiss** zwischen widerstreitenden Zielgruppen ist.
 - "Build to earn" fuer Discovery-Artefakte.
 - Roadmap als Commitment statt als Hypothese.
 - **Broken Trust Loop**: unvalidiertes Feature → negatives Stakeholder-Feedback
   → engere Top-down-Kontrolle → mehr unvalidierte Features.
+- **Alles oder nichts**: nur Feature Factory oder volles Outcome-Team sehen, nichts
+  dazwischen.
 - **Zombie UI**: KI-Erstentwurf als fertig ausgeliefert, weil er poliert wirkt —
   ohne Editor, ohne eigenen Massstab, ohne Blick aufs Ganze.
 
@@ -260,3 +319,6 @@ Bei deutschen Begriffen wenn praeziser: **Produkt-Sinn** (Product Sense),
   Vorlage.
 - **@produxtmanager** — Instagram-Carousel "The Unwritten Rules of Product
   Management", 21.09.2026. Praxis-Beitrag; Folie 03 fehlt in der Vorlage.
+- **Teresa Torres und Petra Wille** — Podcast "All Things Product", Folge
+  "Solution-First Discovery", Product Talk, 08.12.2026. Ausgewertet sind nur die Show
+  Notes; das Transkript liegt hinter der Bezahlschranke.
